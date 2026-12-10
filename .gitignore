@@ -6,6 +6,7 @@
 /lib/
 /lib64/
 /share/
+/etc/
 /pyvenv.cfg
 
 # Virtual environments
@@ -38,3 +39,6 @@ coverage.xml
 .env.*
 !.env.example
 !.env.sample
+
+data/
+.ipynb_checkpoints/
